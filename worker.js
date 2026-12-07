@@ -10,7 +10,7 @@ export default {
     const WEB_PASS = env.WEB_PASS || "OA1ege5TM4";     
     const PROXY_USER = env.PROXY_USER || "proxyuser";   
     const PROXY_PASS = env.PROXY_PASS || "gQ@*_Y7#6u}I";   
-    const configuredProxyPort = env.PROXY_PORT ? parseInt(env.PROXY_PORT, 10) : 10001;
+    const configuredProxyPort = env.PROXY_PORT ? parseInt(env.PROXY_PORT, 10) : 15438;
     const PROXY_PORT = Number.isInteger(configuredProxyPort) && configuredProxyPort >= 1 && configuredProxyPort <= 65535 ? configuredProxyPort : 10001;
 
     // ====================================================
